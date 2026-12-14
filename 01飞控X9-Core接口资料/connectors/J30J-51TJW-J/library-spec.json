@@ -1,0 +1,641 @@
+{
+  "part": "J30J-51TJW-J",
+  "footprint": "J30J-51TJW-J",
+  "pinCount": 51,
+  "gridMm": {
+    "column": 1.27,
+    "row": 2.54
+  },
+  "rowCounts": [
+    18,
+    17,
+    16
+  ],
+  "numbering": "插合面，从右向左；下排1-18，中排19-35，上排36-51",
+  "padMm": {
+    "drill": 0.55,
+    "outer": 1.0
+  },
+  "symbolPins": [
+    {
+      "pinNumber": "1",
+      "x": 850,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "2",
+      "x": 800,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "3",
+      "x": 750,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "4",
+      "x": 700,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "5",
+      "x": 650,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "6",
+      "x": 600,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "7",
+      "x": 550,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "8",
+      "x": 500,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "9",
+      "x": 450,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "10",
+      "x": 400,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "11",
+      "x": 350,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "12",
+      "x": 300,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "13",
+      "x": 250,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "14",
+      "x": 200,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "15",
+      "x": 150,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "16",
+      "x": 100,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "17",
+      "x": 50,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "18",
+      "x": 0,
+      "y": 200,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "19",
+      "x": 825,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "20",
+      "x": 775,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "21",
+      "x": 725,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "22",
+      "x": 675,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "23",
+      "x": 625,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "24",
+      "x": 575,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "25",
+      "x": 525,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "26",
+      "x": 475,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "27",
+      "x": 425,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "28",
+      "x": 375,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "29",
+      "x": 325,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "30",
+      "x": 275,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "31",
+      "x": 225,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "32",
+      "x": 175,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "33",
+      "x": 125,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "34",
+      "x": 75,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "35",
+      "x": 25,
+      "y": 100,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "36",
+      "x": 800,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "37",
+      "x": 750,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "38",
+      "x": 700,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "39",
+      "x": 650,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "40",
+      "x": 600,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "41",
+      "x": 550,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "42",
+      "x": 500,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "43",
+      "x": 450,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "44",
+      "x": 400,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "45",
+      "x": 350,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "46",
+      "x": 300,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "47",
+      "x": 250,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "48",
+      "x": 200,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "49",
+      "x": 150,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "50",
+      "x": 100,
+      "y": 0,
+      "rotation": 180
+    },
+    {
+      "pinNumber": "51",
+      "x": 50,
+      "y": 0,
+      "rotation": 180
+    }
+  ],
+  "footprintPadsMm": [
+    {
+      "pinNumber": "1",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "2",
+      "x": -1.27,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "3",
+      "x": -2.54,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "4",
+      "x": -3.81,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "5",
+      "x": -5.08,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "6",
+      "x": -6.35,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "7",
+      "x": -7.62,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "8",
+      "x": -8.89,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "9",
+      "x": -10.16,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "10",
+      "x": -11.43,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "11",
+      "x": -12.7,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "12",
+      "x": -13.97,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "13",
+      "x": -15.24,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "14",
+      "x": -16.51,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "15",
+      "x": -17.78,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "16",
+      "x": -19.05,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "17",
+      "x": -20.32,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "18",
+      "x": -21.59,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "19",
+      "x": -0.635,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "20",
+      "x": -1.905,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "21",
+      "x": -3.175,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "22",
+      "x": -4.445,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "23",
+      "x": -5.715,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "24",
+      "x": -6.985,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "25",
+      "x": -8.255,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "26",
+      "x": -9.525,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "27",
+      "x": -10.795,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "28",
+      "x": -12.065,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "29",
+      "x": -13.335,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "30",
+      "x": -14.605,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "31",
+      "x": -15.875,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "32",
+      "x": -17.145,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "33",
+      "x": -18.415,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "34",
+      "x": -19.685,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "35",
+      "x": -20.955,
+      "y": 2.54,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "36",
+      "x": -1.27,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "37",
+      "x": -2.54,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "38",
+      "x": -3.81,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "39",
+      "x": -5.08,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "40",
+      "x": -6.35,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "41",
+      "x": -7.62,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "42",
+      "x": -8.89,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "43",
+      "x": -10.16,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "44",
+      "x": -11.43,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "45",
+      "x": -12.7,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "46",
+      "x": -13.97,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "47",
+      "x": -15.24,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "48",
+      "x": -16.51,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "49",
+      "x": -17.78,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "50",
+      "x": -19.05,
+      "y": 5.08,
+      "rotation": 0
+    },
+    {
+      "pinNumber": "51",
+      "x": -20.32,
+      "y": 5.08,
+      "rotation": 0
+    }
+  ],
+  "files": {
+    "kicad_sym": "docs\\connectors\\J30J-51TJW-J\\J30J-51TJW-J.kicad_sym",
+    "kicad_mod": "docs\\connectors\\J30J-51TJW-J\\J30J-51TJW-J.kicad_mod",
+    "esym": "docs\\connectors\\J30J-51TJW-J\\J30J-51TJW-J.esym",
+    "efoo": "docs\\connectors\\J30J-51TJW-J\\J30J-51TJW-J.efoo"
+  }
+}

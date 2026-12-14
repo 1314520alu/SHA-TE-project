@@ -1,0 +1,27 @@
+# 沙特项目仓库属性：保护 CAD/二进制文件，统一文本换行符
+
+# 二进制与 CAD 原始格式：不做换行符转换，不做文本 diff/merge
+*.step   binary
+*.stp    binary
+*.dwg    binary
+*.dxf    binary
+*.wrl    binary
+*.pdf    binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.zip    binary
+*.db     binary
+*.efoo   binary
+*.esym   binary
+
+# 文本文件统一使用 LF
+*.md         text eol=lf
+*.py         text eol=lf
+*.json       text eol=lf
+*.sql        text eol=lf
+*.svg        text eol=lf
+*.scad       text eol=lf
+*.kicad_mod  text eol=lf
+*.kicad_sym  text eol=lf
