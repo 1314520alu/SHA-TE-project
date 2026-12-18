@@ -1,0 +1,5 @@
+# Local EDA session snapshots, generated previews and analysis caches
+/pwm_v2/
+/pcb_cli_backup/
+__pycache__/
+*.pyc
